@@ -1,0 +1,26 @@
+﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel.DataAnnotations;
+using System.ComponentModel.DataAnnotations.Schema;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ProjetoTeste.Models
+{
+    [Table("tb_user")]
+    public class User
+    {
+       [Key]
+       [DatabaseGenerated(DatabaseGeneratedOption.Identity)]
+       public Guid Id { get; set; }
+
+       [Required]
+       [MaxLength(255)]
+       public string Name { get; set; }
+       public string Email { get; set; }
+       public string Password { get; set; }
+       public string Bio {  get; set; }
+       public string Slug { get; set; } 
+    }
+}
