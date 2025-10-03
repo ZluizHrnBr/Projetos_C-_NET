@@ -32,3 +32,4 @@ C:\Users\Luiz Guilherme\source\repos\ProjetoTeste\ProjetoTeste\obj\Debug\net5.0\
 C:\Users\Luiz Guilherme\source\repos\ProjetoTeste\ProjetoTeste\bin\Debug\net5.0\Humanizer.dll
 C:\Users\Luiz Guilherme\source\repos\ProjetoTeste\ProjetoTeste\bin\Debug\net5.0\Microsoft.EntityFrameworkCore.Design.dll
 C:\Users\Luiz Guilherme\source\repos\ProjetoTeste\ProjetoTeste\bin\Debug\net5.0\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Luiz Guilherme\source\repos\ProjetoTeste\ProjetoTeste\obj\Debug\net5.0\ProjetoTeste.sourcelink.json

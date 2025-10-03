@@ -3,16 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\Luiz Guilherme\\source\\repos\\ProjetoTeste\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{C04DD5F6-4807-4C96-AD9C-87FF3B83A992}|ProjetoTeste\\ProjetoTeste.csproj|c:\\users\\luiz guilherme\\source\\repos\\projetoteste\\projetoteste\\datacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C04DD5F6-4807-4C96-AD9C-87FF3B83A992}|ProjetoTeste\\ProjetoTeste.csproj|solutionrelative:projetoteste\\datacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{C04DD5F6-4807-4C96-AD9C-87FF3B83A992}|ProjetoTeste\\ProjetoTeste.csproj|c:\\users\\luiz guilherme\\source\\repos\\projetoteste\\projetoteste\\models\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C04DD5F6-4807-4C96-AD9C-87FF3B83A992}|ProjetoTeste\\ProjetoTeste.csproj|solutionrelative:projetoteste\\models\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{C04DD5F6-4807-4C96-AD9C-87FF3B83A992}|ProjetoTeste\\ProjetoTeste.csproj|c:\\users\\luiz guilherme\\source\\repos\\projetoteste\\projetoteste\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C04DD5F6-4807-4C96-AD9C-87FF3B83A992}|ProjetoTeste\\ProjetoTeste.csproj|solutionrelative:projetoteste\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C04DD5F6-4807-4C96-AD9C-87FF3B83A992}|ProjetoTeste\\ProjetoTeste.csproj|c:\\users\\luiz guilherme\\source\\repos\\projetoteste\\projetoteste\\datacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C04DD5F6-4807-4C96-AD9C-87FF3B83A992}|ProjetoTeste\\ProjetoTeste.csproj|solutionrelative:projetoteste\\datacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{C04DD5F6-4807-4C96-AD9C-87FF3B83A992}|ProjetoTeste\\ProjetoTeste.csproj|c:\\users\\luiz guilherme\\source\\repos\\projetoteste\\projetoteste\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -26,30 +26,17 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "DataContext.cs",
-              "DocumentMoniker": "C:\\Users\\Luiz Guilherme\\source\\repos\\ProjetoTeste\\ProjetoTeste\\DataContext.cs",
-              "RelativeDocumentMoniker": "ProjetoTeste\\DataContext.cs",
-              "ToolTip": "C:\\Users\\Luiz Guilherme\\source\\repos\\ProjetoTeste\\ProjetoTeste\\DataContext.cs",
-              "RelativeToolTip": "ProjetoTeste\\DataContext.cs",
-              "ViewState": "AgIAABEAAAAAAAAAAAAgwBQAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-02T21:03:56.615Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Produto.cs",
               "DocumentMoniker": "C:\\Users\\Luiz Guilherme\\source\\repos\\ProjetoTeste\\ProjetoTeste\\Models\\Produto.cs",
               "RelativeDocumentMoniker": "ProjetoTeste\\Models\\Produto.cs",
               "ToolTip": "C:\\Users\\Luiz Guilherme\\source\\repos\\ProjetoTeste\\ProjetoTeste\\Models\\Produto.cs",
               "RelativeToolTip": "ProjetoTeste\\Models\\Produto.cs",
-              "ViewState": "AgIAAA4AAAAAAAAAAAAAwB0AAAAIAAAAAAAAAA==",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-02T21:00:26.83Z",
               "EditorCaption": ""
@@ -62,22 +49,35 @@
               "RelativeDocumentMoniker": "ProjetoTeste\\Models\\User.cs",
               "ToolTip": "C:\\Users\\Luiz Guilherme\\source\\repos\\ProjetoTeste\\ProjetoTeste\\Models\\User.cs",
               "RelativeToolTip": "ProjetoTeste\\Models\\User.cs",
-              "ViewState": "AgIAABAAAAAAAAAAAAAQwBIAAAAXAAAAAAAAAA==",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAxwBIAAAAXAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-02T20:53:19.116Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Luiz Guilherme\\source\\repos\\ProjetoTeste\\ProjetoTeste\\Program.cs",
               "RelativeDocumentMoniker": "ProjetoTeste\\Program.cs",
               "ToolTip": "C:\\Users\\Luiz Guilherme\\source\\repos\\ProjetoTeste\\ProjetoTeste\\Program.cs",
               "RelativeToolTip": "ProjetoTeste\\Program.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACgAAAByAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-02T12:17:19.351Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DataContext.cs",
+              "DocumentMoniker": "C:\\Users\\Luiz Guilherme\\source\\repos\\ProjetoTeste\\ProjetoTeste\\DataContext.cs",
+              "RelativeDocumentMoniker": "ProjetoTeste\\DataContext.cs",
+              "ToolTip": "C:\\Users\\Luiz Guilherme\\source\\repos\\ProjetoTeste\\ProjetoTeste\\DataContext.cs",
+              "RelativeToolTip": "ProjetoTeste\\DataContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T21:03:56.615Z",
               "EditorCaption": ""
             }
           ]
